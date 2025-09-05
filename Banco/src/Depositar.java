@@ -10,6 +10,7 @@ public class Depositar {
         return saldo;
     }
 
+    
     public double total(double cantidad ){
 
         if(cantidad>0){
