@@ -11,8 +11,14 @@ public class Depositar {
     }
 
     public double total(double cantidad ){
-        saldo+=cantidad;
-        return saldo;
+
+        if(cantidad>0){
+            saldo+=cantidad;
+            System.out.println("Depósito realizado. Saldo actual: " + saldo);
+        }else{
+            System.out.println("Cantidad inválida. No se puede depositar.");
+
+        }return saldo;
     }
 
 }
