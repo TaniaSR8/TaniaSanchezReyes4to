@@ -1,10 +1,18 @@
 public class Consultar {
 
-    //private double consultar;
+  private double saldo = 0;
+
+    public double getSaldo() {
+        return saldo;
+    }
 
 
-    public void consulta(double cantidad){
-        System.out.println("Esta es la cantidad actual "+cantidad);
+    public void setSaldo(double saldo) {
+        this.saldo = saldo;
+    }
+
+    public void consulta(double saldo){
+        System.out.println("Esta es la cantidad actual "+saldo);
     }
 
 
